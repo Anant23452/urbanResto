@@ -1447,7 +1447,7 @@
             <label for="notes">Special Requests</label>
             <textarea id="notes" name="notes" placeholder="Allergies, celebrations, seating preferences..."></textarea>
           </div>
-          <button type="submit" class="form-submit">Confirm Reservation</button>
+          <button type="submit" class="form-submit">Preview reservation</button>
           <div class="form-message" id="formMessage"></div>
         </form>
       </div>
@@ -1672,7 +1672,7 @@
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      formMessage.textContent = 'Thank you! Your reservation request has been received. We will confirm via email shortly.';
+      formMessage.textContent = 'Demo form: no table reservation has been sent or confirmed.';
       formMessage.className = 'form-message success';
       form.reset();
       setTimeout(() => { formMessage.className = 'form-message'; }, 5000);
